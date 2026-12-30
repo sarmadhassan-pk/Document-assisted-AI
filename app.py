@@ -22,7 +22,7 @@ from sentence_transformers import SentenceTransformer
 st.set_page_config(page_title="AI Document Assistant", page_icon="📄", layout="wide")
 
 EMBEDDING_MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
-GROQ_MODEL_NAME = "llama-3.3-70b-versatile"
+GROQ_MODEL_NAME = "openai/gpt-oss-120b"
 SUPPORTED_EXTENSIONS = {".pdf", ".docx", ".txt", ".md"}
 CHUNK_SIZE = 1_000
 CHUNK_OVERLAP = 150
